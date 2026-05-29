@@ -1,0 +1,83 @@
+/* Global Application Style */
+QWidget {
+    background-color: #121212;
+    color: #E1E1E1;
+    font-family: "Segoe UI";
+}
+
+/* Search and Playlist Inputs */
+QLineEdit { 
+    background-color: #1E1E1E; 
+    color: #E1E1E1; 
+    border: 1px solid #1E1E1E; 
+    border-radius: 5px; 
+    padding: 5px; 
+    font-size: 11px; 
+}
+
+QLineEdit:focus { 
+    border: 1px solid #BB86FC; 
+}
+
+/* Buttons */
+QPushButton { 
+    background-color: #1E1E1E; 
+    color: #E1E1E1; 
+    border: none; 
+    border-radius: 5px; 
+    font-weight: bold; 
+    font-size: 12px;
+}
+
+QPushButton:hover { 
+    background-color: #BB86FC; 
+    color: #121212; 
+}
+
+/* Queue List */
+QListWidget { 
+    background-color: #1E1E1E; 
+    color: #E1E1E1; 
+    border: none; 
+    border-radius: 5px; 
+    padding: 5px; 
+    font-size: 12px;
+}
+
+QListWidget::item:selected { 
+    background-color: #BB86FC; 
+    color: #121212; 
+}
+
+/* Labels */
+QLabel {
+    background: transparent;
+}
+
+/* Override rules for transparent media control layout */
+QPushButton#shuffleBtn, QPushButton#playPauseBtn, QPushButton#nextBtn { 
+    background-color: rgba(255, 255, 255, 0.08)!important; 
+    color: #E1E1E1;
+    border: none;
+    /* Exactly half of 25px ensures a flawless small circle */
+    border-radius: 12px; 
+    padding: 0px;
+}
+
+/* Hover style: Subtle bright glow override */
+QPushButton#shuffleBtn:hover, QPushButton#playPauseBtn:hover, QPushButton#nextBtn:hover { 
+    background-color: rgba(255, 255, 255, 0.22)!important; 
+    color: #E1E1E1; 
+}
+
+/* Pressed style: Deepens the background color when actively clicked */
+QPushButton#shuffleBtn:pressed, QPushButton#playPauseBtn:pressed, QPushButton#nextBtn:pressed { 
+    background-color: rgba(255, 255, 255, 0.32)!important; 
+}
+
+
+QLabel#albumArt {
+    background-color: #1E1E1E; /* Dark backing if image is missing */
+    border: 2px solid rgba(255, 255, 255, 0.15); /* Sleek, soft white border */
+    border-radius: 8px; /* Smoothly curved corners */
+}
